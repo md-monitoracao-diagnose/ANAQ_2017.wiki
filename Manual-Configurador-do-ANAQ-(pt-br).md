@@ -8,6 +8,8 @@
    * [Seção Log](#secao_log)
    * [Seção Comunicação](#secao_comunicacao)
    * [Seção Pós Processamento](#secao_pos_processamento)
+   * [Seção Localização](#secao_local)
+
 
 <a name="objetivo"></a>
 ## Objetivo
@@ -152,6 +154,7 @@ Valor padrão: 7200
 * Possíveis valores: “True”- ativa o módulo. “False” - desativa o módulo.
 * Valor padrão: “False”
 
+<a name="secao_local"></a>
 ### Seção LOCAL
 **Chave**: lang
 * Descrição: Define a linguagem a ser utilizada para as mensagens de log do ANAQ
