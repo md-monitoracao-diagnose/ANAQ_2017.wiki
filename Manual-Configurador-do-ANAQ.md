@@ -1,21 +1,33 @@
 # DOCUMENTAÇÃO ANAQ_CONFIG.INI
 
+1. [Objetivo](#objetivo)
+2. [Parâmetros](#parametros)
+   * [Seção ANAQ](#secao_anaq)
+   * [Seção Pastas](#secao_pastas)
+   * [Seção Config ANAQ](#secao_config_analise)
+   * [Seção Pastas](#secao_log)
+   * [Seção Pastas](#secao_comunicacao)
+   * [Seção Pastas](#secao_pos_processamento)
+
+<a name="objetivo"></a>
 ## Objetivo
 O arquivo ANAQ_CONFIG.ini é um arquivo contido na pasta de instalação do ANAQ (por padrão, C:\ANAQ\) e visa conter os parâmetros de configuração operacional deste. Alguns destes parâmetros poderão ser migrados para dentro da configuração contida no banco de dados, enquanto que outros permanecerão nele para não misturar funcionalidades operacionais do programa com as do sistema. Esta documentação visa enumerar os possíveis parâmetros que podem ser configurados na última versão do ANAQ e a forma própria para especificá-los. A configuração possui uma série de valores padrão que são utilizados no caso de um parâmetro não estar expressamente especificado no arquivo e estes também estarão descritos abaixo.
 	A disposição geral do arquivo se dá conforme o padrão de arquivos INI, que é um padrão informal para agrupar e especificar parâmetros. Para maiores informações sobre o padrão, consulte o seguinte link: http://pt.wikipedia.org/wiki/INI_%28formato_de_arquivo%29. Seguindo este padrão, os parâmetros estarão agrupados por seções, sendo cada parâmetro caracterizado por uma chave identificadora e o seu valor propriamente dito. Se um parâmetro não está especificado no arquivo, seu valor padrão é utilizado.
 
-
+<a name="parametros"></a>
 ## Parâmetros
+<a name="secao_anaq"></a>
 ### Seção ANAQ
 **Chave**: nome do analisador.
 * **Descrição**: Nome do ANAQ. Deve corresponder ao nome do analisador correspondente na tabela do banco de dados. Só irá processar os equipamentos associados a este analisador.
 * **Possíveis valores**: Nome do analisador exatamente como está configurado no MDM
 * **Valor padrão**: “ANAQ”.
-
 **Chave**: modelo de dados
 * **Descrição**: Modelo de dados de persistência a ser usado. Deve ser selecionado entre os modelos de persistência já implementados no ANAQ. Usar qualquer valor diferente destes resulta em erro na inicialização.
 * **Possíveis valores**: "SQLSERVER_MDM2.8.5" ou "ORACLE_MDM2.8.5”.
 * **Valor padrão**: "SQLSERVER_MDM2.8.5"
+
+<a name="secao_pastas"></a>
 ### Seção PASTAS
 **Chave**: driver
 * Descrição: Caminho em disco absoluto para a pasta onde estão localizados os plug-ins de driver de aquisição do ANAQ.
@@ -47,6 +59,7 @@ O arquivo ANAQ_CONFIG.ini é um arquivo contido na pasta de instalação do ANAQ
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ\Temp\”
 
+<a name="secao_config_analise"></a>
 ### Seção CONFIG_ANALISE
 **Chave**: numRefCarregadas
 * Descrição: Número máximo de referências que podem ficar simultaneamente carregadas na memória do ANAQ para a análise. Quando uma nova referência deve ser carregada quando o número máximo já foi carregado, a referência que tem mais tempo desde sua última utilização é descartada.
@@ -78,6 +91,7 @@ O arquivo ANAQ_CONFIG.ini é um arquivo contido na pasta de instalação do ANAQ
 * Possíveis valores: Números inteiros maiores que zero
 Valor padrão: 7200
 
+<a name="secao_log"></a>
 ### Seção LOG
 **Chave**: arquivoLog
 * Descrição: Caminho absoluto para o arquivo de log que será utilizado para registrar as ações do ANAQ.  
@@ -109,6 +123,7 @@ Valor padrão: 7200
 * Possíveis valores: “True”- habilita a funcionalidade. “False” - desabilita a funcionalidade.
 * Valor padrão: “False”
 
+<a name="secao_comunicacao"></a>
 ### Seção COMUNICACAO
 **Chave**: portaWS
 * Descrição: Porta de comunicação que o ANAQ irá escutar para se comunicar com os Web Services.   
@@ -120,6 +135,7 @@ Valor padrão: 7200
 * Possíveis valores: Números inteiros positivos maiores que zero
 * Valor padrão: 10
 
+<a name="secao_pos_processamento"></a>
 ### Seção POS_PROCESSAMENTO
 **Chave**: alarmaRegistra
 * Descrição: Controla a ativação do módulo de pós-processamento responsável por criar registros baseando-se no critério de existirem alarmes resultantes da análise. Este é um módulo padrão para o MDM e deve estar sempre ativado para o funcionamento adequado do sistema.   
