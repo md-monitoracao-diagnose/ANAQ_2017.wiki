@@ -17,32 +17,32 @@ O arquivo ANAQ_CONFIG.ini é um arquivo contido na pasta de instalação do ANAQ
 * **Possíveis valores**: "SQLSERVER_MDM2.8.5" ou "ORACLE_MDM2.8.5”.
 * **Valor padrão**: "SQLSERVER_MDM2.8.5"
 ### Seção PASTAS
-* Chave: driver
+Chave: driver
 * Descrição: Caminho em disco absoluto para a pasta onde estão localizados os plug-ins de driver de aquisição do ANAQ.
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ\Plugins\Driver\”
 
-* Chave: teste
+Chave: teste
 * Descrição: Caminho em disco absoluto para a pasta onde estão localizados os plug-ins de teste do ANAQ.
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ\Plugins\Teste\”
 
-* Chave: validacao
+Chave: validacao
 * Descrição: Caminho em disco absoluto para a pasta onde estão localizados os plug-ins de validação do ANAQ.
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ\Plugins\Validacao\”
 
-* Chave: virtualizacao
+Chave: virtualizacao
 * Descrição: Caminho em disco absoluto para a pasta onde estão localizados os plug-ins de virtualização do ANAQ.
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ\Plugins\Virtualizacao\”
 
-* Chave: registros
+Chave: registros
 * Descrição: Caminho em disco absoluto para a pasta onde serão salvos registros que falharam na hora de serem salvos usando o modelo de persistência
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ\Temp\”
 
-* Chave: dadosPersistentes
+Chave: dadosPersistentes
 * Descrição: Caminho em disco absoluto para a pasta onde serão salvos os estados que devem ser persistidos entre reinícios do ANAQ.
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ\Temp\”
@@ -53,23 +53,23 @@ Chave: numRefCarregadas
 * Possíveis valores: Número inteiros maiores que zero
 * Valor padrão: 20
 
-* Chave: workersAquisicao
+Chave: workersAquisicao
 * Descrição: Define o número de processos paralelos que executam durante o loop de aquisição. Mais processos paralelos podem aproveitar múltiplos cores em um processador, mas consomem mais memória.
 * Possíveis valores: Número inteiros maiores que zero
 * Valor padrão: Total de cores disponíveis ao sistema operacional
 
-* Chave: workersAnalise
+Chave: workersAnalise
 * Descrição: Define o número de processos paralelos que executam durante o loop de análise. Mais processos paralelos podem aproveitar múltiplos cores em um processador, mas consomem mais memória.
 * Possíveis valores: Número inteiros maiores que zero
 * Valor padrão: Total de cores disponíveis ao sistema operacional
 
-* Chave: numHistoricoEstabilidade
+Chave: numHistoricoEstabilidade
 * Descrição: Define o número de amostras anteriores utilizadas para calcular o valor médio do ponto de operação. A verificação de tolerância para determinar estabilidade do equipamento compara a medição atual com esta média. Se ocorrem variações lentas no ponto de operação, é necessário aumentar este valor para detectar variação.
 * Possíveis valores: Número inteiros maiores que zero
 * Valor padrão: 20
 
 
-* Chave: analiseTransiente
+Chave: analiseTransiente
 * Descrição: Habilita ou desabilita análises utilizando testes absolutos (sem o uso de referência) quando o equipamento está em estado indefinido ou transiente. 
 * Possíveis valores: “True”- ativa análise transiente “False” - desativa análise transiente
 * Valor padrão: “False”
@@ -81,36 +81,32 @@ Valor padrão: 7200
 
 
 ### Seção LOG
-* Chave: arquivoLog
+Chave: arquivoLog
 * Descrição: Caminho absoluto para o arquivo de log que será utilizado para registrar as ações do ANAQ.  
 * Possíveis valores: Caminhos de disco completos
 * Valor padrão: “C:\ANAQ\log.txt”
 
-* Chave: maxBytesLog
+Chave: maxBytesLog
 * Descrição: Define o número de bytes que o arquivo de log pode possuir. Assim que este ultrapassar este valor, é feito um backup e o original é limpo.  O arquivo de backup passa a possuir o mesmo nome do original, mas usando a extensão “.bkp”. 
 * Possíveis valores: Número inteiros maiores que zero
 * Valor padrão: 10000000
 
-* Chave: nivelDebug
+Chave: nivelDebug
 * Descrição: Define a quantidade de informação de debug que será gerada para o log.
 * Possíveis valores: Número inteiros maiores que zero
 * Valor padrão: 0
 
-* Chave: pasta de log de dados
+Chave: pasta de log de dados
 * Descrição: pasta que serpa armazenado os arquivos de log de dados.
 * Possíveis valores: Caminhos de disco completos.
 * Valor padrão: “C:\ANAQ2017\LOG de Dados”
 
-* Chave: intervalo entre medições (segundos)
+Chave: intervalo entre medições (segundos)
 * Descrição: intervalo entre criação de logs.
 * Possíveis valores: números inteiros maiores que zero.
 * Valor padrão: “21600”
 
-
-
-
-
-* Chave: habilitado
+Chave: habilitado
 * Descrição: habilita ou desabilita a funcionalidade de log de dados.
 * Possíveis valores: “True”- habilita a funcionalidade. “False” - desabilita a funcionalidade.
 * Valor padrão: “False”
