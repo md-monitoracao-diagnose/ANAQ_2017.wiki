@@ -6,7 +6,7 @@ O arquivo ANAQ_CONFIG.ini é um arquivo contido na pasta de instalação do ANAQ
 
 ## Parâmetros
 ### Seção ANAQ
-**Chave**: nome do analisador
+**Chave**: nome do analisador.
 **Descrição**: Nome do ANAQ. Deve corresponder ao nome do analisador correspondente na tabela do banco de dados. Só irá processar os equipamentos associados a este analisador.
 **Possíveis valores**: Nome do analisador exatamente como está configurado no MDM
 **Valor padrão**: “ANAQ”
