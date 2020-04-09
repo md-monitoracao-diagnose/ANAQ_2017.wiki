@@ -5,9 +5,9 @@
    * [Seção ANAQ](#secao_anaq)
    * [Seção Pastas](#secao_pastas)
    * [Seção Config ANAQ](#secao_config_analise)
-   * [Seção Pastas](#secao_log)
-   * [Seção Pastas](#secao_comunicacao)
-   * [Seção Pastas](#secao_pos_processamento)
+   * [Seção Log](#secao_log)
+   * [Seção Comunicação](#secao_comunicacao)
+   * [Seção Pós Processamento](#secao_pos_processamento)
 
 <a name="objetivo"></a>
 ## Objetivo
